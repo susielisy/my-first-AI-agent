@@ -1,3 +1,5 @@
 PROJECT CLAUDE.md
 memory-personal.md
-Output/
+.DS_Store
+.claude/
+settings.local.json
