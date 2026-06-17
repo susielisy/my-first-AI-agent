@@ -1,8 +1,8 @@
-# My First AI Agent — 3-Level Market Research Agent
+# 3-Level Market Research Agent
 
-I built a 3-level research agent using Claude Code. It produces structured, evidence-backed market research using a three-phase framework: map the market, find the gap, lock the angle.
+This is a 3-level research agent built using Claude Code. It produces structured, evidence-backed market research using a three-phase framework: map the market, find the gap, lock the angle.
 
-Disclaimer: This is a practice project I did following Teacher's Tech YT video. A lot of the content used below is directly from his video, with my own twist referncing other resources. I recommend following his video doing this too - very beginner friendly.
+Note: Built as a learning project following Teacher's Tech on YT. The workflow structure draws from his tutorial with my own twist. Highly recommend following the original video if you're just getting started like me — very beginner friendly.
 
 ---
 
